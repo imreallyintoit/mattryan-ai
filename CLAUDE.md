@@ -158,7 +158,8 @@ always matches what the bar shows.
 4. 03 Engagements (anchor `#engagements`) — a vertical timeline grouped by
    year, newest first, with an era filter chip row (All, G2, Upwork, Slack,
    Workday era, PeopleSoft era); entries with a confirmed matching photo
-   (Customer Success Summit Chicago 2025, Workday Rising 2018) carry it inline
+   (Customer Success Summit Chicago 2025, Workday Rising 2018 and 2019,
+   Pavilion GTM 2026, Chief Customer Officer Summit) carry it inline
 5. 04 Formats and audiences, with a small photo of a real working session
    next to the formats list
 6. Contact — same pattern as the other two pages

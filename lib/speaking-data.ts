@@ -65,7 +65,7 @@ export type RawEngagement = {
   image?: string;
 };
 
-// All 17 confirmed engagements, newest first within each year. Year grouping
+// All 18 confirmed engagements, newest first within each year. Year grouping
 // and the Upcoming badge are both derived from startDate below rather than
 // hardcoded, so this list is the only thing to edit for a new talk.
 export const rawEngagements: RawEngagement[] = [
@@ -77,6 +77,16 @@ export const rawEngagements: RawEngagement[] = [
     startDate: "2026-11-18",
     city: "Chicago, IL",
     era: "G2",
+  },
+  {
+    event: "Chief Customer Officer Summit",
+    title: "Building an AI-Powered Go-to-Market Operating System",
+    description: "Next-generation CCO strategy: balancing AI-driven efficiency against enterprise retention. What changes when post-sales runs as an operating system rather than disconnected motions.",
+    dates: "Nov 17, 2026",
+    startDate: "2026-11-17",
+    city: "Chicago, IL",
+    era: "G2",
+    image: "/speaking/cco-summit-chicago-2026.jpg",
   },
   {
     event: "ZERO-IN 2026 (ChurnZero)",
@@ -95,6 +105,7 @@ export const rawEngagements: RawEngagement[] = [
     startDate: "2026-09-30",
     city: "New York, NY",
     era: "G2",
+    image: "/speaking/pavilion-gtm-2026.jpg",
   },
   {
     event: "Customer Success Summit Chicago 2025",
@@ -159,6 +170,7 @@ export const rawEngagements: RawEngagement[] = [
     startDate: "2019-10-14",
     city: "Orlando, FL",
     era: "Workday era",
+    image: "/speaking/workday-rising-2019.jpg",
   },
   {
     event: "Workday Rising 2018",

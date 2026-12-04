@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { eras, layerMix, brrCurve, type LayerMix } from "@/data/brrStory";
 
-// Plot geometry. v (BRR%) maps 40 to 85 onto the plot's vertical range so
+// Plot geometry. v (retention%) maps 40 to 85 onto the plot's vertical range so
 // the 49% start and 80% goal both sit comfortably inside the frame instead
 // of hugging an edge.
 const VB_W = 920;
@@ -89,7 +89,7 @@ export default function BrrStoryChart() {
         viewBox={`0 0 ${VB_W} ${VB_H}`}
         className="brr-svg"
         role="img"
-        aria-label="Illustrative growth curve of booked renewal rate rising from 49 percent in March 2024 to 80 percent in October 2026 across six eras."
+        aria-label="Illustrative growth curve of retention rising from 49 percent in March 2024 to 80 percent in October 2026 across six eras."
       >
         {eras.map((era, i) => (
           <rect
@@ -112,7 +112,7 @@ export default function BrrStoryChart() {
           strokeDasharray="4 4"
         />
         <text x={6} y={goalY - 8} textAnchor="start" fill="var(--ink-faint)" fontSize="12" fontFamily="var(--font-mono)">
-          Goal: 80% BRR
+          Goal: 80% retention
         </text>
 
         <path

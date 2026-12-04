@@ -43,7 +43,7 @@ export default function SystemPage() {
             <div className="readout">
               <div className="readout-item">
                 <span className="readout-val signal">49% to 80%</span>
-                <span className="readout-label">Booked renewal rate</span>
+                <span className="readout-label">Retention</span>
               </div>
               <div className="readout-item">
                 <span className="readout-val signal">60%</span>
@@ -81,7 +81,7 @@ export default function SystemPage() {
             <nav className="foreword-guide" aria-label="Page sections">
               {[
                 { num: "01", href: "#system",     label: "System",       desc: "The architecture: how the Prediction Loop runs as a continuous operating system across the customer journey." },
-                { num: "02", href: "#proof",       label: "Proof",        desc: "The outcomes: how booked renewal rate went from 49% to 80%, and the data behind it." },
+                { num: "02", href: "#proof",       label: "Proof",        desc: "The outcomes: how retention went from 49% to 80%, and the data behind it." },
                 { num: "03", href: "#activation",  label: "Activation",   desc: "The human motion: why the first 30 days determine renewal, and the model built to win that window." },
                 { num: "04", href: "#practice",    label: "In practice",  desc: "The motion: 14 live agentic workflows running across sales, success, and onboarding today." },
                 { num: "05", href: "#governance",  label: "Governance",   desc: "The foundation: the intake and triage system that keeps AI work coherent and scalable." },
@@ -240,7 +240,7 @@ export default function SystemPage() {
               From 49% to 80%.
             </h2>
             <p className="lede">
-              When I joined G2 in March 2024, booked renewal rate was 49%.
+              When I joined G2 in March 2024, retention was 49%.
               Churn was something we reported after it happened. Two and a
               half years later it is 80%. It did not come from more
               headcount. It came from routing every account to the right mix
@@ -309,8 +309,8 @@ export default function SystemPage() {
             <Reveal className="metric is-wide-num" delay={0}>
               <div className="num signal">49% to 80%</div>
               <div className="cap">
-                Booked renewal rate since March 2024, by treating churn as a
-                product, marketing, and GTM engineering problem instead of a
+                Retention since March 2024, by treating churn as a product,
+                marketing, and GTM engineering problem instead of a
                 renewal-desk problem.
               </div>
             </Reveal>
@@ -586,7 +586,7 @@ export default function SystemPage() {
               in the first 30 days determines whether a customer reaches
               renewal as an advocate or a churn risk. Every late-stage
               intervention is a failure of early signal. This is the window
-              that moved booked renewal rate the most.
+              that moved retention the most.
             </p>
           </Reveal>
 

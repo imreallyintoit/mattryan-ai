@@ -135,7 +135,7 @@ left. The four workflow cards' "How it works" breakdown is a
 `<details>`/`<summary>` (`.wf-how`), closed by default; don't force it open
 or convert it back to a plain div.
 
-Proof opens with the "49% to 80%" BRR story before its four stat cards:
+Proof opens with the "49% to 80%" retention story before its four stat cards:
 intro paragraph, a four-item bridge explaining how the three layers worked
 together, `<BrrStoryChart />`, then a closing line. The chart
 (`components/BrrStoryChart.tsx`, data in `data/brrStory.ts`) draws an
@@ -233,29 +233,31 @@ page.
 
 ## Content that must stay accurate
 
-Matt's real numbers (booked renewal rate (BRR) from 49% to 80% since he
-joined G2 in March 2024, a +31 point climb; 60% support cost cut; $2.7M
-savings; $4M services revenue; 0–8 Pulse Score; 90–180 day lead time) and
-career facts come from his resume and the FY27 G2 churn BOD deck. The site
-used to anchor this on a "46% renewal lift" stat; that framing is retired
-site-wide in favor of the "49% to 80%" BRR story (`/system`'s Proof section,
-`components/BrrStoryChart.tsx`, `data/brrStory.ts`) because it is a single
-number anyone can picture rising, not a derived lift percentage. Never
-convert "49% to 80%" into a relative percentage ("63% lift"); always state
-it as the two absolute numbers or "+31 points". Don't invent new metrics.
-One exception stands deliberately: `lib/speaking-data.ts`'s Customer Success
-Summit Chicago 2025 engagement description still says "lifting renewal
-rates 46%", because it's a record of what that November 2025 talk actually
-said, not current marketing copy, and BRR had not reached 80% yet at that
-date. Don't silently rewrite it to match the current framing. Links:
-LinkedIn `linkedin.com/in/matthewwryan`, email `matthew773@gmail.com`. Matt
-asked for his GitHub profile link removed site-wide (it no longer appears in
-the footer, the profile page's About links, or the Person JSON-LD `sameAs`
+Matt's real numbers (retention from 49% to 80% since he joined G2 in March
+2024, a +31 point climb; 60% support cost cut; $2.7M savings; $4M services
+revenue; 0–8 Pulse Score; 90–180 day lead time) and career facts come from
+his resume and the FY27 G2 churn BOD deck. The site used to anchor this on
+a "booked renewal rate (BRR)" label and, before that, a "46% renewal lift"
+stat; both framings are retired site-wide in favor of calling the metric
+"retention" (`/system`'s Proof section, `components/BrrStoryChart.tsx`,
+`data/brrStory.ts`), matching the wording on Matt's resume. The component
+file name, exported identifiers, and CSS classes (`BrrStoryChart`,
+`brrCurve`, `.brr-chart`, etc.) keep the `brr` name as an internal code
+label only; no user-facing copy or aria-label should say "BRR" or "booked
+renewal rate" anywhere. Never convert "49% to 80%" into a relative
+percentage ("63% lift"); always state it as the two absolute numbers or
+"+31 points". Don't invent new metrics. `lib/speaking-data.ts`'s Customer
+Success Summit Chicago 2025 engagement description now says "lifting
+retention from 49% to 80%", matching the current framing rather than
+preserving the original talk's "46%" wording. Links: LinkedIn
+`linkedin.com/in/matthewwryan`, email `matthew773@gmail.com`. Matt asked for
+his GitHub profile link removed site-wide (it no longer appears in the
+footer, the profile page's About links, or the Person JSON-LD `sameAs`
 array); don't re-add a GitHub link anywhere without asking him first.
 
 The Pulse Score interpretation matrix on `/system` (the eight-profile table)
 separately shows a "48%" and a "93% to 48%" range — that's an unrelated
-illustrative renewal rate for one profile, not the renewal-lift metric above.
+illustrative renewal rate for one profile, not the retention metric above.
 Don't conflate the two or "fix" the matrix to make a repo-wide search for 48%
 return zero; the matrix's numbers are real, if you touch them, verify with
 Matt first.

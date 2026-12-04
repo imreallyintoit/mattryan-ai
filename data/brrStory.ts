@@ -46,7 +46,7 @@ export const eras: Era[] = [
     stat: "4 stages",
     statCaption: "Land, Adopt, Expand, Renew, each with an owner",
     humans:
-      "The Customer Lifecycle Performance System gives every stage an owner and a control metric. Cross-functional lifecycle workshop. Arresting churn becomes a company OKR with an 80%+ BRR goal.",
+      "The Customer Lifecycle Performance System gives every stage an owner and a control metric. Cross-functional lifecycle workshop. Arresting churn becomes a company OKR with an 80%+ retention goal.",
     agents:
       "Pulse Score designed to replace the 2020 Adoption Score, as the signal that will decide which layer acts.",
     digital:
@@ -83,7 +83,7 @@ export const eras: Era[] = [
     title: "Close the loop",
     dates: "Aug to Oct 2026",
     stat: "+31 pts",
-    statCaption: "BRR gained since March 2024",
+    statCaption: "Retention gained since March 2024",
     humans:
       "Services offered as investment instead of discounts. Review and services incentives for CSMs. Voice of customer rebuilt around churn interviews.",
     agents:
@@ -107,7 +107,7 @@ export const layerMix: LayerMix[] = [
   { era: 6, humans: 30, agents: 35, digital: 35 },
 ];
 
-// Normalized curve points (x: 0 to 1 across the chart, v: BRR%). An
+// Normalized curve points (x: 0 to 1 across the chart, v: retention%). An
 // illustrative story curve, not plotted monthly data; see the "Illustrative
 // trajectory" note rendered under the chart.
 export type CurvePoint = { x: number; v: number };

@@ -15,14 +15,14 @@ export const topics: Topic[] = [
     pillar: "AI-Native Post-Sales Operating Systems",
     title: "Architecting the AI-First Customer Lifecycle",
     body: "Agent-delivered, human-led systems from onboarding to renewal.",
-    proof: "Booked renewal rate from 49% to 80%, activation up from 8.6% to 39.1%, 60% support cost cut.",
+    proof: "Retention from 49% to 80%, activation up from 8.6% to 39.1%, 60% support cost cut.",
   },
   {
     n: "02",
     pillar: "Predictive Retention and Customer Outcome Science",
     title: "Churn Isn't a Product, Marketing, or Revenue Problem. It's a Business Problem.",
     body: "Leading indicators that surface risk long before the renewal window.",
-    proof: "0 to 8 health model, 90 to 180 days of warning, about 80% churn recall versus 60%, and BRR from 49% to 80%.",
+    proof: "0 to 8 health model, 90 to 180 days of warning, about 80% churn recall versus 60%, and retention from 49% to 80%.",
   },
   {
     n: "03",
@@ -99,7 +99,7 @@ export const rawEngagements: RawEngagement[] = [
   {
     event: "Customer Success Summit Chicago 2025",
     title: "Preventing Churn Before It Starts: Predictive Analytics for Proactive Risk Management",
-    description: "How G2 rebuilt post-sales around a predictive health score that flags risk 90 to 180 days before renewal, lifting renewal rates 46%.",
+    description: "How G2 rebuilt post-sales around a predictive health score that flags risk 90 to 180 days before renewal, lifting retention from 49% to 80%.",
     dates: "Nov 19 to 20, 2025",
     startDate: "2025-11-19",
     city: "Chicago, IL",

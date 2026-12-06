@@ -20,6 +20,10 @@ const photoStrip = [
     caption: "Aon Hewitt, the HR consulting practice that later spun off into Alight.",
   },
   {
+    src: "/speaking/slack-leader-of-the-year.jpg",
+    caption: "Slack, 2022. Named Leader of the Year, Customer Success.",
+  },
+  {
     src: "/speaking/csc-summit-stage.jpg",
     caption: "Customer Success Summit, Chicago. Customer Success Collective.",
   },

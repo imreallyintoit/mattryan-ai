@@ -169,8 +169,11 @@ always matches what the bar shows.
 1. Hero — thesis line + mono-treated stage photo + "Book a talk" CTA, plus a
    "Download speaker one-sheet" button (same button repeats near the closing
    CTA) linking to `/matt-ryan-speaker-one-sheet.pdf`
-2. 01 Through the years — a six-photo career strip, 2006 to now, all in the
-   mono-photo treatment so wildly different cameras and eras read as one story
+2. 01 Through the years — a seven-photo career strip, 2006 to now, all in the
+   mono-photo treatment so wildly different cameras and eras read as one
+   story. `.photo-strip` uses `repeat(auto-fit, minmax(110px, 1fr))` (the
+   same reflow technique as `.build-grid` and `.proof-grid`) so the
+   non-round photo count wraps cleanly instead of leaving a dead cell
 3. 02 Speaking topics — six bookable pillars, each one sentence plus one
    proof line from the operating history
 4. 03 Engagements (anchor `#engagements`) — a vertical timeline grouped by

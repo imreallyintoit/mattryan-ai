@@ -21,6 +21,18 @@ in the executive room" (the About heading), "operating system rather than
 disconnected motions" (currently on /speaking, the CCO Summit talk). Don't let
 edits accidentally duplicate one of these elsewhere.
 
+Wording conventions from Matt's December 2026 resume and LinkedIn refresh:
+call what he built at Slack "the forward deployed practice" (not "forward
+deployed engineering" or "a team") when describing its growth, 2 to 65+
+architects in 18 months, $100K to $11M; the "Forward Deployed Engineering"
+topic/pillar name itself is unchanged. Call the 14 shipped G2 agents
+"production agents" (not "agentic workflows"). Wherever the site gives a
+short label-style descriptor of what Matt does (the metadata `<title>` on
+`app/page.tsx`, not his literal job title), use the resume header's four
+labels: AI Deployment and Customer Leader, Forward Deployed Engineering,
+Professional Services, Customer Success. Any mention of G2's MCP launch
+should note it's live in Claude, ChatGPT, and Microsoft Copilot.
+
 ## What this site is about
 
 The **AI GTM Operating System** — Matt's framework for running go-to-market as a
@@ -135,9 +147,15 @@ left. The four workflow cards' "How it works" breakdown is a
 `<details>`/`<summary>` (`.wf-how`), closed by default; don't force it open
 or convert it back to a plain div.
 
-Proof opens with the "49% to 80%" retention story before its four stat cards:
-intro paragraph, a four-item bridge explaining how the three layers worked
-together, `<BrrStoryChart />`, then a closing line. The chart
+Proof opens with the "49% to 80%" retention story before its five stat cards
+(retention, $2.7M savings, $6.5M services revenue, the 0→8 Pulse Score, and
+4.5x activation): intro paragraph, a four-item bridge explaining how the
+three layers worked together, `<BrrStoryChart />`, then a closing line. The
+five cards use `.proof-grid`'s `repeat(auto-fit, minmax(190px, 1fr))` (same
+reflow technique as `.build-grid` on the profile page) rather than a fixed
+4-column grid, so the odd count wraps cleanly instead of leaving a dead
+cell; at the `--maxw` container width this currently fits all five on one
+row. The chart
 (`components/BrrStoryChart.tsx`, data in `data/brrStory.ts`) draws an
 illustrative (not measured) Catmull-Rom curve through six eras via SVG,
 plus six HTML columns (stacking as cards below 900px) each with a title,
@@ -186,7 +204,7 @@ and author metadata are left unset rather than traded for working links.
 markup, and shared with the one-sheet.** `lib/speaking-data.ts` exports
 `topics` and `rawEngagements: RawEngagement[]`; both `app/speaking/page.tsx`
 and `app/speaking/one-sheet/page.tsx` import from there so the two surfaces
-can't drift on a talk title, date, or figure. All 17 engagements render
+can't drift on a talk title, date, or figure. All 18 engagements render
 unconditionally. All date math, year grouping, the newest-first sort within
 each year, and the Upcoming flag, happens once in the speaking page's Server
 Component by comparing each entry's `startDate` (ISO) against `todayISO` as
@@ -235,9 +253,19 @@ page.
 ## Content that must stay accurate
 
 Matt's real numbers (retention from 49% to 80% since he joined G2 in March
-2024, a +31 point climb; 60% support cost cut; $2.7M savings; $4M services
-revenue; 0–8 Pulse Score; 90–180 day lead time) and career facts come from
-his resume and the FY27 G2 churn BOD deck. The site used to anchor this on
+2024, a +31 point climb; 60% support cost cut; $2.7M savings; $6.5M services
+revenue; activation up 4.5x, 8.6% to 39.1%; 0–8 Pulse Score; 90–180 day lead
+time) and career facts come from his resume and the FY27 G2 churn BOD deck.
+The services revenue figure was updated from $4M to $6.5M per Matt's
+December 2026 resume and LinkedIn refresh (see
+`/Users/mryan/Downloads/mattryan-ai-updates.md`); it appears in
+`app/system/page.tsx`'s Proof stat grid and `lib/speaking-data.ts`'s
+"Building Services From Zero" topic. That same update doc also asked about a
+separate $1.5M post-sales opex reduction figure next to the existing $2.7M
+AI-support-savings stat; Matt did not confirm whether it replaces or
+supplements $2.7M, so it has not been added anywhere. Don't add a $1.5M
+figure or touch the $2.7M stat without checking with Matt first. The site
+used to anchor this on
 a "booked renewal rate (BRR)" label and, before that, a "46% renewal lift"
 stat; both framings are retired site-wide in favor of calling the metric
 "retention" (`/system`'s Proof section, `components/BrrStoryChart.tsx`,

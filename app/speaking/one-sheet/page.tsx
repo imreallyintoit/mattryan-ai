@@ -28,7 +28,7 @@ const proofStrip = [
   { figure: "49% to 80%", label: "retention at G2" },
   { figure: "60%", label: "support cost cut" },
   { figure: "90 to 180 days", label: "of churn warning before renewal" },
-  { figure: "$100K to $11M", label: "forward deployed engineering at Slack" },
+  { figure: "$100K to $11M", label: "the forward deployed practice at Slack" },
 ];
 
 // Flattened-to-white marks from the same set the site's "Built at" rail uses
@@ -100,16 +100,17 @@ export default function OneSheetPage() {
                 Matt Ryan is VP of Global Solutions and Customer Success at
                 G2. He architected G2&apos;s AI GTM Operating System: a
                 predictive health score, a 30-day activation model, and 14
-                live agentic workflows running from onboarding to renewal. He
-                also co-launched G2&apos;s commercial MCP strategy.
+                production agents running from onboarding to renewal. He
+                also co-launched G2&apos;s commercial MCP strategy, live in
+                Claude, ChatGPT, and Microsoft Copilot.
               </p>
               <p>
                 He started as a software engineer and has spent 20 years
                 building the teams that get enterprise software adopted. At
-                Slack he grew forward deployed engineering from a $100K pilot
-                to an $11M business with 65+ architects. At Alight he scaled
-                a Workday practice toward a business approaching $200M under
-                private equity ownership.
+                Slack he grew the forward deployed practice from a $100K
+                pilot to an $11M business, 2 to 65+ architects in 18 months.
+                At Alight he grew a Workday practice into a $200M business
+                under private equity ownership.
               </p>
             </section>
 

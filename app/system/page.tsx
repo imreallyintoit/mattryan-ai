@@ -83,7 +83,7 @@ export default function SystemPage() {
                 { num: "01", href: "#system",     label: "System",       desc: "The architecture: how the Prediction Loop runs as a continuous operating system across the customer journey." },
                 { num: "02", href: "#proof",       label: "Proof",        desc: "The outcomes: how retention went from 49% to 80%, and the data behind it." },
                 { num: "03", href: "#activation",  label: "Activation",   desc: "The human motion: why the first 30 days determine renewal, and the model built to win that window." },
-                { num: "04", href: "#practice",    label: "In practice",  desc: "The motion: 14 live agentic workflows running across sales, success, and onboarding today." },
+                { num: "04", href: "#practice",    label: "In practice",  desc: "The motion: 14 production agents running across sales, success, and onboarding today." },
                 { num: "05", href: "#governance",  label: "Governance",   desc: "The foundation: the intake and triage system that keeps AI work coherent and scalable." },
               ].map(({ num, href, label, desc }) => (
                 <a key={href} href={href} className="fg-row">
@@ -322,7 +322,7 @@ export default function SystemPage() {
               </div>
             </Reveal>
             <Reveal className="metric" delay={160}>
-              <div className="num alert">$4M</div>
+              <div className="num alert">$6.5M</div>
               <div className="cap">
                 New services revenue stood up from zero, with a 95% renewal
                 rate for participating customers.
@@ -333,6 +333,13 @@ export default function SystemPage() {
               <div className="cap">
                 A predictive customer-health model giving a leading-indicator
                 view of risk 90 to 180 days ahead of renewal.
+              </div>
+            </Reveal>
+            <Reveal className="metric" delay={320}>
+              <div className="num alert">4.5x</div>
+              <div className="cap">
+                Jump in fully activated products in the first 30 days, from
+                8.6% to 39.1%.
               </div>
             </Reveal>
           </div>
@@ -735,9 +742,10 @@ export default function SystemPage() {
               <div className="insight-stat">21%</div>
               <div className="insight-head">Submission-to-production rate</div>
               <p className="insight-body">
-                14 of 67 ideas became maintained, production-grade agents. The
-                rest were triaged, deprioritized, or declined. Governance is the
-                filter.
+                14 of 67 ideas graduated from team-wide experimentation into
+                production agents in a governed AI operating system,
+                delivering measurable results. The rest were triaged,
+                deprioritized, or declined. Governance is the filter.
               </p>
             </div>
             <div className="insight-card">

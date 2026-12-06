@@ -97,16 +97,16 @@ function MicrophoneIcon({ size }: { size: number }) {
 }
 
 export const metadata = {
-  title: "Matt Ryan · AI Adoption, Forward Deployed Engineering, and Customer Success",
+  title: "Matt Ryan · AI Deployment and Customer Leader, Forward Deployed Engineering, Professional Services, Customer Success",
   description:
     "Matt Ryan builds forward deployed engineering and post-sales teams for enterprise AI adoption. Applied AI leader and VP, Global Solutions at G2.",
   openGraph: {
-    title: "Matt Ryan · AI Adoption, Forward Deployed Engineering, and Customer Success",
+    title: "Matt Ryan · AI Deployment and Customer Leader, Forward Deployed Engineering, Professional Services, Customer Success",
     description:
       "Matt Ryan builds forward deployed engineering and post-sales teams for enterprise AI adoption. Applied AI leader and VP, Global Solutions at G2.",
   },
   twitter: {
-    title: "Matt Ryan · AI Adoption, Forward Deployed Engineering, and Customer Success",
+    title: "Matt Ryan · AI Deployment and Customer Leader, Forward Deployed Engineering, Professional Services, Customer Success",
     description:
       "Matt Ryan builds forward deployed engineering and post-sales teams for enterprise AI adoption. Applied AI leader and VP, Global Solutions at G2.",
   },
@@ -159,10 +159,8 @@ export default function Home() {
               <span className="highlight">one</span>.
             </h1>
             <p className="lede hero-lede">
-              I build the teams that get AI adopted inside complex
-              enterprises: forward deployed engineering, professional
-              services, and post-sales. I started as a software engineer and
-              still think like one.
+              Former software engineer who builds the teams and systems that
+              turn enterprise AI into adopted, renewing revenue.
             </p>
             <div className="hero-actions">
               <Link href="/system" className="btn btn-primary">
@@ -244,18 +242,19 @@ export default function Home() {
                 credible.</strong>
               </p>
               <p>
-                At Alight, under private equity ownership, I scaled a Workday
-                practice from a $10M acquisition to a business approaching
-                $200M. The board did not care about effort. It cared whether
-                the business was getting more valuable, and I still run every
+                At Alight, under private equity ownership, I grew a Workday
+                practice from a $10M acquisition into a $200M business, and
+                ran the full practice for more than a year before leaving.
+                The board did not care about effort. It cared whether the
+                business was getting more valuable, and I still run every
                 decision through retention, margin, and the investor story.
               </p>
               <p>
-                At Slack, I built a team of 65+ forward deployed technical
-                architects through the IPO and the $27B Salesforce
-                acquisition. Then came Upwork and G2, where everything
-                converged: one operating model with AI running across the
-                customer lifecycle.
+                At Slack, I built the forward deployed practice from 2 to
+                65+ technical architects in 18 months, through the IPO and
+                the $27B Salesforce acquisition. Then came Upwork and G2,
+                where everything converged: one operating model with AI
+                running across the customer lifecycle.
               </p>
               <div className="about-links">
                 <a href="https://www.linkedin.com/in/matthewwryan/" target="_blank" rel="noopener noreferrer">
@@ -403,8 +402,8 @@ export default function Home() {
                 <p>
                   A predictive system for go-to-market that took retention
                   from 49% to 80%: the Pulse Score, a 30-day activation
-                  model, and 14 live agentic workflows. Documented end to
-                  end.
+                  model, and 14 production agents in a governed AI
+                  operating system. Documented end to end.
                 </p>
                 <div className="work-feature-stats">
                   <span><strong>49% to 80%</strong> retention</span>
@@ -440,18 +439,18 @@ export default function Home() {
               },
               {
                 tag: "Slack / Salesforce · 2020 to 2022",
-                title: "Forward deployed engineering, $100K to $11M",
-                body: "Grew a pilot into an $11M annual business and a team of 65+ forward deployed architects on three continents. At Rivian, every vehicle on the production line had its own Slack channel wired to real-time alerts.",
+                title: "The forward deployed practice, $100K to $11M",
+                body: "Grew a pilot into an $11M annual business, 2 to 65+ forward deployed architects in 18 months, across three continents. At Rivian, every vehicle on the production line had its own Slack channel wired to real-time alerts.",
               },
               {
                 tag: "Alight / Strada · 2012 to 2020",
-                title: "Workday practice, $10M to ~$200M",
-                body: "Built the delivery framework and go-to-market from a 60-person acquisition. Clients included UPS, Goldman Sachs, and Home Depot.",
+                title: "Workday practice, $10M to $200M",
+                body: "Built the delivery framework and go-to-market from a 60-person acquisition, and ran the full practice solo for the final year. Clients included UPS, Goldman Sachs, and Home Depot.",
               },
               {
                 tag: "G2 · 2025",
                 title: "Repositioning G2 for the agent economy",
-                body: "Co-launched G2's commercial MCP strategy, opening G2's data to AI agents as buyers.",
+                body: "Co-launched G2's commercial MCP strategy, opening G2's data to AI agents as buyers. Now live in Claude, ChatGPT, and Microsoft Copilot.",
                 link: { href: "https://ai.g2.com", label: "ai.g2.com" },
               },
             ].map(({ tag, title, body, link }) => (
@@ -591,7 +590,7 @@ export default function Home() {
                 {
                   when: "2024 to NOW",
                   who: "G2 · VP, Global Solutions & Customer Success",
-                  what: "Architected the AI GTM Operating System; built professional services from inception across three regions; co-launched G2's commercial MCP strategy. Retention rose from 49% to 80%.",
+                  what: "Architected the AI GTM Operating System; built professional services from inception across three regions; co-launched G2's commercial MCP strategy, now live in Claude, ChatGPT, and Microsoft Copilot. Retention rose from 49% to 80%.",
                   logoSlug: "g2",
                   logoName: "G2",
                 },
@@ -605,14 +604,14 @@ export default function Home() {
                 {
                   when: "2020 to 2022",
                   who: "Slack (Salesforce) · Professional Services Leader",
-                  what: "Built customer delivery, customer experience, and a team of 65+ forward deployed technical architects. Through the IPO and the $27B Salesforce acquisition. Named Slack Leader of the Year, 2022.",
+                  what: "Built customer delivery, customer experience, and grew the forward deployed practice from 2 to 65+ architects in 18 months. Through the IPO and the $27B Salesforce acquisition. Named Slack Leader of the Year, 2022.",
                   logoSlug: "slack",
                   logoName: "Slack",
                 },
                 {
                   when: "2012 to 2020",
                   who: "Alight / Strada · VP, Professional Services",
-                  what: "Scaled a Workday HCM practice from a $10M acquisition with 60 consultants toward a business approaching $200M, through an Aon spin-off and Blackstone acquisition.",
+                  what: "Grew a Workday HCM practice from a $10M acquisition with 60 consultants into a $200M business, through an Aon spin-off and Blackstone acquisition, running the full practice solo for the final year.",
                   logoName: "Alight",
                 },
                 {

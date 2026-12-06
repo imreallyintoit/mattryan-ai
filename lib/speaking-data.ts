@@ -29,28 +29,28 @@ export const topics: Topic[] = [
     pillar: "MCP and AI Agents in B2B SaaS",
     title: "Preparing Your Enterprise Data for AI Agents",
     body: "How MCP lets agents act on customer data safely, and the governance that keeps it coherent.",
-    proof: "Co-launched G2's commercial MCP strategy.",
+    proof: "Co-launched G2's commercial MCP strategy, live in Claude, ChatGPT, and Microsoft Copilot.",
   },
   {
     n: "04",
     pillar: "Forward Deployed Engineering",
     title: "Forward Deployed Engineering",
     body: "Put technical people next to customers, then productize what recurs.",
-    proof: "Built Slack's team of 65+ forward deployed architects and grew it from $100K to $11M.",
+    proof: "Built Slack's forward deployed practice from 2 to 65+ architects in 18 months, and grew it from $100K to $11M.",
   },
   {
     n: "05",
     pillar: "Building Services From Zero",
     title: "Building Services From Zero",
     body: "What I learned building services at Slack and G2, and scaling one at Alight: pricing, packaging, and coverage without linear headcount.",
-    proof: "Review Managed Services from zero to $4M with a 95% renewal rate.",
+    proof: "Review Managed Services from zero to $6.5M with a 95% renewal rate.",
   },
   {
     n: "06",
     pillar: "Running a Services P&L Under Private Equity",
     title: "The Board Does Not Care About Effort",
     body: "Running a services P&L under private equity.",
-    proof: "Scaled toward a business approaching $200M through an Aon spin-off and Blackstone ownership.",
+    proof: "Grew the practice into a $200M business through an Aon spin-off and Blackstone ownership, running it solo for the final year.",
   },
 ];
 

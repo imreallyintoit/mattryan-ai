@@ -294,6 +294,13 @@ Don't conflate the two or "fix" the matrix to make a repo-wide search for 48%
 return zero; the matrix's numbers are real, if you touch them, verify with
 Matt first.
 
+## Redirects
+
+`next.config.mjs` redirects `/tripwire` (and anything under it) to
+`https://tripwire-peach.vercel.app`, Matt's ZoomInfo GTM.AI Builder Contest
+entry (December 2026). It's a temporary (307) redirect on purpose so the
+target can change. It isn't a page, so it stays out of `app/sitemap.ts`.
+
 ## Analytics
 
 `app/layout.tsx` renders `<GoogleAnalytics gaId="G-08RW7TDK58" />` from

@@ -85,8 +85,11 @@ sections carry the reading order:
    one-line principles
 4. 03 Expertise — four competencies, forward deployed engineering first
 5. 04 Selected work — featured card links to `/system`, plus four career projects
-6. 05 Things I build myself — five image-topped `.build-card`s (`.build-grid`
-   in globals.css): Infiniti and Youthy (personal projects), Pack 5 Wilmette
+6. 05 Things I build myself — six image-topped `.build-card`s (`.build-grid`
+   in globals.css): Tripwire (Matt's ZoomInfo GTM.AI Builder Contest entry,
+   December 2026, linking to the access-gated app at
+   tripwire-peach.vercel.app, icon `SignalIcon`), Infiniti and Youthy
+   (personal projects), Pack 5 Wilmette
    and the Village of Wilmette AI advisory (community and civic), and the
    Breast Cancer Research Foundation (volunteer advisory). `.build-grid` uses
    `repeat(auto-fit, minmax(260px, 1fr))` rather than a fixed column count so

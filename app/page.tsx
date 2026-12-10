@@ -40,6 +40,20 @@ function RibbonIcon({ size }: { size: number }) {
 // line art as RibbonIcon above and the rest of the site's decorative SVGs.
 // Swap each one out for a real image once Matt supplies it (see the
 // .is-placeholder TODO near the build-grid markup below).
+// Tripwire: concentric signal arcs with one amber point, the prediction firing.
+function SignalIcon({ size }: { size: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path
+        d="M4.9 19.1a10 10 0 0 1 0-14.2 M7.8 16.2a6 6 0 0 1 0-8.4 M16.2 7.8a6 6 0 0 1 0 8.4 M19.1 4.9a10 10 0 0 1 0 14.2"
+        stroke="var(--ink-faint)"
+        strokeWidth="1.4"
+        strokeLinecap="round"
+      />
+      <circle cx="12" cy="12" r="2" fill="var(--alert)" />
+    </svg>
+  );
+}
 function InfinityIcon({ size }: { size: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 24 16" fill="none" aria-hidden="true">
@@ -495,6 +509,14 @@ export default function Home() {
           <div className="build-grid">
             {[
               {
+                tag: "Builder contest",
+                title: "Tripwire",
+                body: "Tripwire catches the moment an account becomes buyable: a new executive, fresh funding, a hiring spike, or a champion who just changed jobs. I built it for ZoomInfo's GTM.AI Builder Contest in December 2026, fusing ZoomInfo intent, scoops, funding, hiring, and contact data with G2 reviews, a calendar, and a live map. It's prediction applied to pipeline, so teams act before a competitor does.",
+                link: { href: "https://tripwire-peach.vercel.app", label: "See Tripwire (access on request)" },
+                imageAlt: "Signal arcs with one highlighted point, standing in for Tripwire until a real product screenshot is ready.",
+                Icon: SignalIcon,
+              },
+              {
                 tag: "Personal project",
                 title: "Infiniti",
                 body: "Infiniti preserves a person's stories, voice, and values so the people they love can keep hearing from them. A Life Chronicler captures memories through daily prompts, and a Legacy Keeper lets family talk with what was captured, with the person deciding what's kept and who can hear it. I'm building it for my son as a full stack prototype with integrations into headless AI sites.",
@@ -559,7 +581,7 @@ export default function Home() {
             ))}
           </div>
           {/* TODO(Matt): each .build-card-image.is-icon is a small stand-in
-              motif (InfinityIcon, SportIcon, TentIcon, MicrophoneIcon, all
+              motif (SignalIcon, InfinityIcon, SportIcon, TentIcon, MicrophoneIcon, all
               defined near the top of this file), not a real photo. Swap each
               one for a real <img loading="lazy" width={...} height={...}
               src="/....webp"> using the imageAlt text already wired up as

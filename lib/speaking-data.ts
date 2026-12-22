@@ -43,14 +43,14 @@ export const topics: Topic[] = [
     pillar: "Building Services From Zero",
     title: "Building Services From Zero",
     body: "What I learned building services at Slack and G2, and scaling one at Alight: pricing, packaging, and coverage without linear headcount.",
-    proof: "Review Managed Services from zero to $6.5M with a 95% renewal rate.",
+    proof: "Services and forward deployed engineering at G2, from zero to $8.5M in 12 months.",
   },
   {
     n: "06",
     pillar: "Running a Services P&L Under Private Equity",
     title: "The Board Does Not Care About Effort",
     body: "Running a services P&L under private equity.",
-    proof: "Grew the practice into a $200M business through an Aon spin-off and Blackstone ownership, running it solo for the final year.",
+    proof: "Owned the $200M P&L through an Aon spin-off and Blackstone ownership, running the practice solo for the final year.",
   },
 ];
 

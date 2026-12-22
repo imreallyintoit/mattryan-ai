@@ -322,10 +322,10 @@ export default function SystemPage() {
               </div>
             </Reveal>
             <Reveal className="metric" delay={160}>
-              <div className="num alert">$6.5M</div>
+              <div className="num alert">$8.5M</div>
               <div className="cap">
-                New services revenue stood up from zero, with a 95% renewal
-                rate for participating customers.
+                Services and forward deployed engineering revenue, from zero
+                in 12 months. Review Managed Services customers renew at 95%.
               </div>
             </Reveal>
             <Reveal className="metric" delay={240}>

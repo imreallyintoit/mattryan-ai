@@ -146,7 +146,7 @@ left. The four workflow cards' "How it works" breakdown is a
 or convert it back to a plain div.
 
 Proof opens with the "49% to 80%" retention story before its five stat cards
-(retention, $2.7M savings, $6.5M services revenue, the 0→8 Pulse Score, and
+(retention, $2.7M savings, $8.5M services and FDE revenue, the 0→8 Pulse Score, and
 4.5x activation): intro paragraph, a four-item bridge explaining how the
 three layers worked together, `<BrrStoryChart />`, then a closing line. The
 five cards use `.proof-grid`'s `repeat(auto-fit, minmax(190px, 1fr))` (same
@@ -254,14 +254,15 @@ page.
 ## Content that must stay accurate
 
 Matt's real numbers (retention from 49% to 80% since he joined G2 in March
-2024, a +31 point climb; 60% support cost cut; $2.7M savings; $6.5M services
-revenue; activation up 4.5x, 8.6% to 39.1%; 0–8 Pulse Score; 90–180 day lead
+2024, a +31 point climb; 60% support cost cut; $2.7M savings; $8.5M services
+and FDE revenue in 12 months; activation up 4.5x, 8.6% to 39.1%; 0–8 Pulse Score; 90–180 day lead
 time) and career facts come from his resume and the FY27 G2 churn BOD deck.
-The services revenue figure was updated from $4M to $6.5M per Matt's
-December 2026 resume and LinkedIn refresh (see
-`/Users/mryan/Downloads/mattryan-ai-updates.md`); it appears in
+The services revenue figure is $8.5M for services and FDE combined, in 12
+months, per Matt on December 22, 2026 (it replaces $6.5M and, before that,
+$4M). At Alight he became VP in late 2018 and owned a $200M P&L. The $8.5M
+figure appears in
 `app/system/page.tsx`'s Proof stat grid and `lib/speaking-data.ts`'s
-"Building Services From Zero" topic. That same update doc also asked about a
+"Building Services From Zero" topic. An earlier December 2026 update doc asked about a
 separate $1.5M post-sales opex reduction figure next to the existing $2.7M
 AI-support-savings stat; Matt did not confirm whether it replaces or
 supplements $2.7M, so it has not been added anywhere. Don't add a $1.5M

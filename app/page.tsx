@@ -545,7 +545,7 @@ export default function Home() {
                 {
                   when: "2012 to 2020",
                   who: "Alight / Strada · VP, Professional Services",
-                  what: "Grew a Workday HCM practice from a $10M acquisition with 60 consultants into a $200M business, through an Aon spin-off and Blackstone acquisition, running the full practice solo for the final year.",
+                  what: "Grew a Workday HCM practice from a $10M acquisition with 60 consultants into a $200M business, through an Aon spin-off and Blackstone acquisition. VP from late 2018, owning the full $200M P&L and running the practice solo for the final year.",
                   logoName: "Alight",
                 },
                 {

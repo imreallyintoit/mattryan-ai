@@ -266,77 +266,11 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ---------------- 02 LESSONS EARNED ---------------- */}
-      <section className="section pf-section is-raised" id="lessons">
-        <div className="container">
-          <Reveal className="sec-head">
-            <span className="sec-num">02</span>
-            <span className="sec-label">Lessons earned</span>
-          </Reveal>
-
-          <Reveal delay={60}>
-            <h2 className="display pf-sec-title">
-              I treat every error as a blueprint.
-            </h2>
-          </Reveal>
-
-          <div className="lesson-grid">
-            <Reveal className="lesson-story" delay={80}>
-              <p>
-                Early in my career, one misplaced semicolon cut a DELETE
-                statement off before its WHERE clause. Instead of two rows, it
-                wiped more than 400,000 production employment records. We
-                recovered everything. Then my manager pulled me aside.
-              </p>
-              <p>
-                Since then, I design organizations to engineer mistakes out,
-                not just fix them.
-              </p>
-            </Reveal>
-
-            <Reveal className="lesson-quote" delay={120}>
-              <svg className="lesson-quote-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
-                <circle cx="20" cy="20" r="18" stroke="var(--alert)" strokeWidth="0.75" strokeOpacity="0.25" strokeDasharray="4 3"/>
-                <circle cx="20" cy="20" r="11" stroke="var(--alert)" strokeWidth="1" strokeOpacity="0.5"/>
-                <circle cx="20" cy="20" r="4" fill="var(--alert)"/>
-              </svg>
-              <blockquote>
-                You won&apos;t be remembered for the mistakes you make, only
-                for the ones you make twice.
-              </blockquote>
-              <cite>My manager, roughly 400,000 records later</cite>
-            </Reveal>
-          </div>
-
-          <div className="principles">
-            {[
-              {
-                name: "Resilience",
-                body: "Systems that hold under real load, with failure modes designed for in advance.",
-              },
-              {
-                name: "Repeatability",
-                body: "Delivery that works no matter who is in the room.",
-              },
-              {
-                name: "Accountability",
-                body: "Named owners, measured outcomes, and postmortems that change the design.",
-              },
-            ].map(({ name, body }) => (
-              <Reveal key={name} className="principle" delay={140}>
-                <span className="principle-name">{name}</span>
-                <p>{body}</p>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ---------------- 03 EXPERTISE ---------------- */}
+      {/* ---------------- 02 EXPERTISE ---------------- */}
       <section className="section pf-section" id="expertise">
         <div className="container">
           <Reveal className="sec-head">
-            <span className="sec-num">03</span>
+            <span className="sec-num">02</span>
             <span className="sec-label">Expertise</span>
           </Reveal>
 
@@ -379,11 +313,11 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ---------------- 04 SELECTED WORK ---------------- */}
+      {/* ---------------- 03 SELECTED WORK ---------------- */}
       <section className="section pf-section is-raised" id="work">
         <div className="container">
           <Reveal className="sec-head">
-            <span className="sec-num">04</span>
+            <span className="sec-num">03</span>
             <span className="sec-label">Selected work</span>
           </Reveal>
 
@@ -474,11 +408,11 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ---------------- 05 THINGS I BUILD MYSELF ---------------- */}
+      {/* ---------------- 04 THINGS I BUILD MYSELF ---------------- */}
       <section className="section pf-section" id="build">
         <div className="container">
           <Reveal className="sec-head">
-            <span className="sec-num">05</span>
+            <span className="sec-num">04</span>
             <span className="sec-label">Things I build myself</span>
           </Reveal>
 
@@ -570,11 +504,11 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ---------------- 06 CAREER ---------------- */}
+      {/* ---------------- 05 CAREER ---------------- */}
       <section className="section pf-section" id="career">
         <div className="container">
           <Reveal className="sec-head">
-            <span className="sec-num">06</span>
+            <span className="sec-num">05</span>
             <span className="sec-label">Career</span>
           </Reveal>
 

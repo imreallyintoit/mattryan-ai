@@ -81,11 +81,9 @@ framework and the speaking history each live one click deeper.
 sections carry the reading order:
 1. Hero — thesis line + headshot portrait + "Explore my work" CTA
 2. 01 About — story-driven bio, four short paragraphs
-3. 02 Lessons earned — the semicolon incident, the pull quote, three
-   one-line principles
-4. 03 Expertise — four competencies, forward deployed engineering first
-5. 04 Selected work — featured card links to `/system`, plus four career projects
-6. 05 Things I build myself — five image-topped `.build-card`s (`.build-grid`
+3. 02 Expertise — four competencies, forward deployed engineering first
+4. 03 Selected work — featured card links to `/system`, plus four career projects
+5. 04 Things I build myself — five image-topped `.build-card`s (`.build-grid`
    in globals.css): Infiniti and Youthy (personal projects), Pack 5 Wilmette
    and the Village of Wilmette AI advisory (community and civic), and the
    Breast Cancer Research Foundation (volunteer advisory). `.build-grid` uses
@@ -112,8 +110,8 @@ sections carry the reading order:
    two-color system (a real-world symbol color, not a UI accent) — don't
    reach for `--bcrf-pink` anywhere else, and don't let it drift toward
    being a third site accent.
-7. 06 Career — the timeline, including the Baxter International entry
-8. Contact — email + LinkedIn CTA
+6. 05 Career — the timeline, including the Baxter International entry
+7. Contact — email + LinkedIn CTA
 
 The career timeline and the hero's "Built at" logo rail both use
 `CompanyLogo` — pass a `slug` for a real logo asset, omit it for a plain-text

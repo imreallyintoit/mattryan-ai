@@ -24,7 +24,12 @@ edits accidentally duplicate one of these elsewhere.
 Wording conventions from Matt's December 2026 resume and LinkedIn refresh:
 call what he built at Slack "the forward deployed practice" (not "forward
 deployed engineering" or "a team") when describing its growth, 2 to 65+
-architects in 18 months, $100K to $11M; the "Forward Deployed Engineering"
+architects in 18 months. Slack services as a whole (forward deployed
+engineering plus professional services) went from almost no recognized revenue
+to $100M+ a year; say Matt "helped build" that. The older "$100K to $11M" and
+"through the IPO" claims are retired (Slack listed in 2019, he joined in August
+2020). Forward deployed engineering is the lead phrase, and professional
+services is how it is sold. The "Forward Deployed Engineering"
 topic/pillar name itself is unchanged. Call the 14 shipped G2 agents
 "production agents" (not "agentic workflows"). Wherever the site gives a
 short label-style descriptor of what Matt does (the metadata `<title>` on
@@ -259,7 +264,9 @@ and FDE revenue in 12 months; activation up 4.5x, 8.6% to 39.1%; 0–8 Pulse Sco
 time) and career facts come from his resume and the FY27 G2 churn BOD deck.
 The services revenue figure is $8.5M for services and FDE combined, in 12
 months, per Matt on December 22, 2026 (it replaces $6.5M and, before that,
-$4M). At Alight he became VP in late 2018 and owned a $200M P&L. The $8.5M
+$4M). At Alight he became VP in late 2018 and owned a $200M P&L.
+The 49% to 80% figure is net logo retention, per Matt on December 30, 2026;
+the Proof card on `/system` says so once and "retention" is fine elsewhere. The $8.5M
 figure appears in
 `app/system/page.tsx`'s Proof stat grid and `lib/speaking-data.ts`'s
 "Building Services From Zero" topic. An earlier December 2026 update doc asked about a

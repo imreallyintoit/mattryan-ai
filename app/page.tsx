@@ -234,25 +234,27 @@ export default function Home() {
                 it adopted inside a large enterprise.
               </p>
               <p>
-                At IBM, I led multi-year ERP deployments in regulated
-                industries across nearly 40 countries. Sales teams pulled me
+                At IBM, I learned consulting hands-on, then led multi-year ERP
+                deployments in regulated industries across nearly 40 countries. Sales teams pulled me
                 into deals because I could tell a CIO, honestly, what their
                 investment would produce.{" "}
                 <strong>I was the person who made the quota carrier
                 credible.</strong>
               </p>
               <p>
-                At Alight, under private equity ownership, I grew a Workday
-                practice from a $10M acquisition into a $200M business, and
-                ran the full practice for more than a year before leaving.
+                At Alight, under private equity ownership, I went from
+                leading client implementations to running the full $200M
+                Workday consulting practice, up from a $10M acquisition.
                 The board did not care about effort. It cared whether the
                 business was getting more valuable, and I still run every
                 decision through retention, margin, and the investor story.
               </p>
               <p>
-                At Slack, I built the forward deployed practice from 2 to
-                65+ technical architects in 18 months, through the IPO and
-                the $27B Salesforce acquisition. Then came Upwork and G2,
+                As one of Slack&apos;s first services leaders, I helped build
+                forward deployed engineering and professional services from
+                almost no recognized revenue to $100M+ a year. I grew the
+                forward deployed practice from 2 to 65+ technical architects
+                in 18 months. Then came Upwork and G2,
                 where everything converged: one operating model with AI
                 running across the customer lifecycle.
               </p>
@@ -285,7 +287,7 @@ export default function Home() {
               {
                 n: "01",
                 title: "Forward deployed engineering and services",
-                body: "Technical teams that work beside customers and turn what recurs into product. Built at Slack and G2.",
+                body: "Technical teams that work beside customers and turn what recurs into product, sold as professional services. Built at Slack and G2.",
               },
               {
                 n: "02",
@@ -368,13 +370,13 @@ export default function Home() {
             {[
               {
                 tag: "G2 · 2024 to now",
-                title: "Professional services from inception",
-                body: "I arrived to no implementation function and retention at 49%. I built the services business, pricing, and a delivery model across three regions.",
+                title: "Forward deployed engineering and services from zero",
+                body: "I arrived to no implementation function and retention at 49%. I built forward deployed engineering and professional services from zero to $8.5M in 12 months, with pricing and delivery across three regions.",
               },
               {
                 tag: "Slack / Salesforce · 2020 to 2022",
-                title: "The forward deployed practice, $100K to $11M",
-                body: "Grew a pilot into an $11M annual business, 2 to 65+ forward deployed architects in 18 months, across three continents. At Rivian, every vehicle on the production line had its own Slack channel wired to real-time alerts.",
+                title: "Forward deployed engineering and services, to $100M+ a year",
+                body: "Helped build services from almost no recognized revenue, sold as priced engagements and later retained FDEs. Grew the forward deployed practice from 2 to 65+ architects in 18 months, across three continents. At Rivian, every vehicle on the production line had its own Slack channel wired to real-time alerts.",
               },
               {
                 tag: "Alight / Strada · 2012 to 2020",
@@ -384,7 +386,7 @@ export default function Home() {
               {
                 tag: "G2 · 2025",
                 title: "Repositioning G2 for the agent economy",
-                body: "Co-launched G2's commercial MCP strategy, opening G2's data to AI agents as buyers. Now live in Claude, ChatGPT, and Microsoft Copilot.",
+                body: "Co-developed and launched G2's commercial MCP offering, opening G2's data to AI agents as buyers. Now live in Claude, ChatGPT, and Microsoft Copilot.",
                 link: { href: "https://ai.g2.com", label: "ai.g2.com" },
               },
             ].map(({ tag, title, body, link }) => (
@@ -524,7 +526,7 @@ export default function Home() {
                 {
                   when: "2024 to NOW",
                   who: "G2 · VP, Global Solutions & Customer Success",
-                  what: "Architected the AI GTM Operating System; built professional services from inception across three regions; co-launched G2's commercial MCP strategy, now live in Claude, ChatGPT, and Microsoft Copilot. Retention rose from 49% to 80%.",
+                  what: "Architected the AI GTM Operating System; built forward deployed engineering and professional services from zero to $8.5M in 12 months; co-developed and launched G2's commercial MCP offering, now live in Claude, ChatGPT, and Microsoft Copilot. Retention rose from 49% to 80%.",
                   logoSlug: "g2",
                   logoName: "G2",
                 },
@@ -538,20 +540,20 @@ export default function Home() {
                 {
                   when: "2020 to 2022",
                   who: "Slack (Salesforce) · Professional Services Leader",
-                  what: "Built customer delivery, customer experience, and grew the forward deployed practice from 2 to 65+ architects in 18 months. Through the IPO and the $27B Salesforce acquisition. Named Slack Leader of the Year, 2022.",
+                  what: "Helped build forward deployed engineering and professional services from almost no recognized revenue to $100M+ a year. Grew the forward deployed practice from 2 to 65+ architects in 18 months, through the $27B Salesforce acquisition. Named Slack Leader of the Year, 2022.",
                   logoSlug: "slack",
                   logoName: "Slack",
                 },
                 {
                   when: "2012 to 2020",
                   who: "Alight / Strada · VP, Professional Services",
-                  what: "Grew a Workday HCM practice from a $10M acquisition with 60 consultants into a $200M business, through an Aon spin-off and Blackstone acquisition. VP from late 2018, owning the full $200M P&L and running the practice solo for the final year.",
+                  what: "Rose from leading client implementations to running the entire Workday HCM consulting practice, from a $10M acquisition with 60 consultants to a $200M business, through an Aon spin-off and Blackstone acquisition. VP from late 2018, owning the full $200M P&L and running the practice solo for the final year.",
                   logoName: "Alight",
                 },
                 {
                   when: "2007 to 2012",
                   who: "IBM · Managing Consultant, Global Business Services",
-                  what: "Multi-year ERP and service model deployments for financial services, utilities, and heavily regulated industries. Lived in India over a year, built delivery teams in Poland and the Philippines, worked in nearly 40 countries.",
+                  what: "Learned consulting as a hands-on contributor, then led multi-year ERP and service model deployments for financial services, utilities, and heavily regulated industries. Lived in India over a year, built delivery teams in Poland and the Philippines, worked in nearly 40 countries.",
                   logoSlug: "ibm",
                   logoName: "IBM",
                 },

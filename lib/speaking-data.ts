@@ -29,14 +29,14 @@ export const topics: Topic[] = [
     pillar: "MCP and AI Agents in B2B SaaS",
     title: "Preparing Your Enterprise Data for AI Agents",
     body: "How MCP lets agents act on customer data safely, and the governance that keeps it coherent.",
-    proof: "Co-launched G2's commercial MCP strategy, live in Claude, ChatGPT, and Microsoft Copilot.",
+    proof: "Co-developed and launched G2's commercial MCP offering, live in Claude, ChatGPT, and Microsoft Copilot.",
   },
   {
     n: "04",
     pillar: "Forward Deployed Engineering",
     title: "Forward Deployed Engineering",
     body: "Put technical people next to customers, then productize what recurs.",
-    proof: "Built Slack's forward deployed practice from 2 to 65+ architects in 18 months, and grew it from $100K to $11M.",
+    proof: "Helped build Slack's services to $100M+ a year, and grew its forward deployed practice from 2 to 65+ architects in 18 months.",
   },
   {
     n: "05",
@@ -81,7 +81,7 @@ export const rawEngagements: RawEngagement[] = [
   {
     event: "Chief Customer Officer Summit",
     title: "Building an AI-Powered Go-to-Market Operating System",
-    description: "Next-generation CCO strategy: balancing AI-driven efficiency against enterprise retention. What changes when post-sales runs as an operating system rather than disconnected motions.",
+    description: "Opening keynote. Next-generation CCO strategy: balancing AI-driven efficiency against enterprise retention. What changes when post-sales runs as an operating system rather than disconnected motions.",
     dates: "Nov 17, 2026",
     startDate: "2026-11-17",
     city: "Chicago, IL",

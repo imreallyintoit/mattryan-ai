@@ -309,7 +309,7 @@ export default function SystemPage() {
             <Reveal className="metric is-wide-num" delay={0}>
               <div className="num signal">49% to 80%</div>
               <div className="cap">
-                Retention since March 2024, by treating churn as a product,
+                Net logo retention since March 2024, by treating churn as a product,
                 marketing, and GTM engineering problem instead of a
                 renewal-desk problem.
               </div>
